@@ -1,3 +1,4 @@
+# The printer speaks: it only jams when you are already late.
 LINE = "I only jam when you're already late. It's not a malfunction, it's a performance review."
 
 
