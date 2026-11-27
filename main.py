@@ -1,5 +1,5 @@
 # The printer speaks: it only jams when you are already late.
-LINE = "I only jam when you're already late. It's not a malfunction, it's a performance review."
+LINE = "I have printed 41,208 pages for this office, including six versions of your résumé. Thump me again and the third floor learns which one worked."
 
 
 def validated_line() -> str:
